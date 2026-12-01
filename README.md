@@ -45,6 +45,12 @@ The prototype uses deterministic rules. AI-assisted analysis, live monitoring, a
 | **Carmila Cafe** | A cafe website. | [Repository](https://github.com/JimmyWarner9/CarmilaCafe) |
 
 
+## My contributions in 3D
+
+[![A 3D skyline built from JimmyWarner9's GitHub contributions](https://gitcity.natrajx.in/api/svg?username=JimmyWarner9)](https://gitcity.natrajx.in/JimmyWarner9/simulation)
+
+[Drive through my contribution city](https://gitcity.natrajx.in/JimmyWarner9/simulation) · Powered by [GitCity](https://github.com/rishabhbhartiya/GitCity)
+
 ## Connect
 
 
