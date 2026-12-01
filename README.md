@@ -1,4 +1,4 @@
-![Jimmy Warner Network](https://jimmywarnernetwork.com/images/jimmy-warner-banner.png)
+![Jimmy Warner Network](https://jimmywarnernetwork.com/images/JimmyWanerBanner.png)
 
 
 # Muhammad Hakimi
