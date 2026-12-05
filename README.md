@@ -1,8 +1,27 @@
-[Jimmy Warner Network](https://jimmywarnernetwork.com/images/JimmyWanerBanner.png)
+<a href="https://jimmywarnernetwork.com/">
+  <img
+    width="1500"
+    alt="Jimmy Warner Network"
+    src="https://jimmywarnernetwork.com/images/JimmyWanerBanner.png"
+  />
+</a>
 
-# Muhammad Hakimi Bin Abdul Malik
+<h1 align="center">
+  Muhammad Hakimi Bin Abdul Malik
+</h1>
 
-**Founder of Jimmy Warner Network** · Cybersecurity, AI and interactive web experiences
+<p align="center">
+  <strong>Founder of Jimmy Warner Network</strong>
+  <br/>
+  Cybersecurity · Artificial Intelligence · Software Engineering
+</p>
+
+<p align="center">
+  <a href="https://jimmywarnernetwork.com/">Website</a> ·
+  <a href="https://www.linkedin.com/in/muhammad-hakimi-b7a906297/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/company/jimmy-warner-network/">Company</a> ·
+  <a href="https://gitlab.com/groups/jimmywarnernetwork-group1">GitLab</a>
+</p>
 
 I build digital experiences and explore how security teams can understand complex signals with clarity. My vision for Jimmy Warner Network is an investigation workspace where AI helps connect evidence and explain findings, while people remain in control of decisions.
 
