@@ -8,7 +8,7 @@
 <p align="center">
   <img width="100%"
        alt="Childhood memories"
-       src="./childhood.png" />
+       src="./My%20Photo.jpg" />
 </p>
 
 <h1 align="center">
