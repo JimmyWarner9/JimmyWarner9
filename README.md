@@ -1,9 +1,8 @@
+
 <a href="https://jimmywarnernetwork.com/">
-  <img
-    width="1500"
-    alt="Jimmy Warner Network"
-    src="https://jimmywarnernetwork.com/images/JimmyWanerBanner.png"
-  />
+  <img width="1500"
+       alt="Jimmy Warner Network"
+       src="./assets/header.svg" />
 </a>
 
 <h1 align="center">
