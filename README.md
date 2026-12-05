@@ -1,4 +1,3 @@
-
 <a href="https://jimmywarnernetwork.com/">
   <img width="100%"
        alt="Jimmy Warner Network"
@@ -8,7 +7,7 @@
 <p align="center">
   <img width="100%"
        alt="Childhood memories"
-       src="./assets/childhood.png" />
+       src="./childhood.png" />
 </p>
 
 <h1 align="center">
