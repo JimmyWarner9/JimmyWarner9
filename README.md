@@ -1,4 +1,4 @@
-![Jimmy Warner Network](https://jimmywarnernetwork.com/images/JimmyWanerBanner.png)
+[Jimmy Warner Network](https://jimmywarnernetwork.com/images/JimmyWanerBanner.png)
 
 # Muhammad Hakimi Bin Abdul Malik
 
