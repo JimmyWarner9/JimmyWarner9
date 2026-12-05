@@ -1,9 +1,15 @@
 
 <a href="https://jimmywarnernetwork.com/">
-  <img width="1500"
+  <img width="100%"
        alt="Jimmy Warner Network"
        src="./assets/header.svg" />
 </a>
+
+<p align="center">
+  <img width="100%"
+       alt="Childhood memories"
+       src="./assets/childhood.png" />
+</p>
 
 <h1 align="center">
   Muhammad Hakimi Bin Abdul Malik
