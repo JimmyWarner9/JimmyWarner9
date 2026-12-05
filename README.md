@@ -1,3 +1,4 @@
+
 <a href="https://jimmywarnernetwork.com/">
   <img width="100%"
        alt="Jimmy Warner Network"
@@ -11,7 +12,7 @@
 </p>
 
 <h1 align="center">
-  Muhammad Hakimi Bin Abdul Malik
+  <i>𝓜𝓾𝓱𝓪𝓶𝓶𝓪𝓭 𝓗𝓪𝓴𝓲𝓶𝓲 𝓑𝓲𝓷 𝓐𝓫𝓭𝓾𝓵 𝓜𝓪𝓵𝓲𝓴</i>
 </h1>
 
 <p align="center">
@@ -28,8 +29,6 @@
 </p>
 
 I build digital experiences and explore how security teams can understand complex signals with clarity. My vision for Jimmy Warner Network is an investigation workspace where AI helps connect evidence and explain findings, while people remain in control of decisions.
-
-[Website](https://jimmywarnernetwork.com/) · [LinkedIn](https://www.linkedin.com/in/muhammad-hakimi-b7a906297/) · [Company LinkedIn](https://www.linkedin.com/company/jimmy-warner-network/) · [GitLab](https://gitlab.com/groups/jimmywarnernetwork-group1)
 
 ## What I'm working on
 
