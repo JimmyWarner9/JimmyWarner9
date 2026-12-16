@@ -46,14 +46,6 @@ I build where artificial intelligence, cybersecurity, and exceptional digital ex
 
 My focus is **turning complex data into clear decisions**: investigating security signals, automating technical workflows, and creating products people can understand and trust.
 
-## About me
-
-<img align="right" src="./My%20Photo.jpg" width="220" alt="Muhammad Hakimi as a child" />
-
-My name is **Muhammad Hakimi**. I was born and raised by my mother, whose care and support continue to shape the person I am today.
-
----
-
 ## Jimmy Warner Network
 
 **An independent technology studio building the next generation of human-led security investigations.**
@@ -107,6 +99,14 @@ The platform explores how AI can correlate evidence, explain findings, and accel
   <img src="https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
   <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA" />
 </p>
+
+---
+
+## About me
+
+<img align="right" src="./My%20Photo.jpg" width="220" alt="Muhammad Hakimi as a child" />
+
+My name is **Muhammad Hakimi**. I was born and raised by my mother, whose care and support continue to shape the person I am today.
 
 ---
 
