@@ -17,11 +17,7 @@
   · <a href="https://www.linkedin.com/company/jimmy-warner-network/">Company</a>
   · <a href="https://gitlab.com/groups/jimmywarnernetwork-group1">GitLab</a>
 </p>
-diff --git a/tmp/JimmyWarner9-profile/README.md b/tmp/JimmyWarner9-profile/README.md
-index 0000000..0000000 100644
---- a/tmp/JimmyWarner9-profile/README.md
-+++ b/tmp/JimmyWarner9-profile/README.md
-@@ -32,6 +32,14 @@
+
  
  My focus is **turning complex data into clear decisions**: investigating security signals, automating technical workflows, and creating products people can understand and trust.
  
