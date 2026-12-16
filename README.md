@@ -54,6 +54,12 @@ I build digital experiences and explore how security teams can understand comple
 
 ## Support my work
 
+<p align="center">
+  <a href="https://github.com/sponsors/JimmyWarner9">
+    <img width="180" alt="Jimmy Warner logo" src="./My%20Photo.jpg" />
+  </a>
+</p>
+
 If you find my projects useful, consider sponsoring me on GitHub. Your support helps me continue building independent projects in cybersecurity, AI, and software engineering.
 
 [Become a GitHub Sponsor](https://github.com/sponsors/JimmyWarner9)
