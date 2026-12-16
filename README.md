@@ -1,4 +1,3 @@
-
 <div align="center">
   <a href="https://jimmywarnernetwork.com/">
     <img src="./assets/header.svg" width="100%" alt="Muhammad Hakimi, Founder of Jimmy Warner Network" />
@@ -18,35 +17,32 @@
   · <a href="https://gitlab.com/groups/jimmywarnernetwork-group1">GitLab</a>
 </p>
 
- 
- My focus is **turning complex data into clear decisions**: investigating security signals, automating technical workflows, and creating products people can understand and trust.
- 
-+## About me
-+
-+<img align="right" src="./My%20Photo.jpg" width="220" alt="Muhammad Hakimi as a child" />
-+
-+My name is **Muhammad Hakimi**. I was born and raised by my mother, whose care and support continue to shape the person I am today.
-+
-+---
-+
- ## Jimmy Warner Network
- 
- **An independent technology studio building the next generation of human-led security investigations.**
-<p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20CYBERSECURITY-ff7a1a?style=for-the-badge" alt="AI and cybersecurity" />
-  <img src="https://img.shields.io/badge/BUILT-3D%20%26%20INTERACTIVE-111827?style=for-the-badge&logo=three.js&logoColor=white" alt="3D and interactive" />
-  <img src="https://img.shields.io/badge/LOCATION-MIDDLE%20EAST-111827?style=for-the-badge" alt="Middle East" />
-</p>
+---
+
+## About me
+
+<table>
+  <tr>
+    <td width="68%" valign="middle">
+      I am <strong>Muhammad Hakimi</strong>, a founder and builder working across artificial intelligence, cybersecurity, and interactive digital experiences.
+      <br><br>
+      I was born and raised by my mother, whose care and resilience continue to shape how I approach life and work.
+      <br><br>
+      My focus is turning complex technical problems into clear, practical systems people can trust.
+    </td>
+    <td width="32%" align="center" valign="middle">
+      <img src="./My%20Photo.jpg" width="220" alt="Muhammad Hakimi" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## The mission
+## My work
 
-I build where artificial intelligence, cybersecurity, and exceptional digital experiences intersect.
+I build where AI, cybersecurity, and exceptional digital experiences intersect. I focus on investigating security signals, automating technical workflows, and creating products that keep people in control of important decisions.
 
-My focus is **turning complex data into clear decisions**: investigating security signals, automating technical workflows, and creating products people can understand and trust.
-
-## Jimmy Warner Network
+### Jimmy Warner Network
 
 **An independent technology studio building the next generation of human-led security investigations.**
 
@@ -61,11 +57,9 @@ The platform explores how AI can correlate evidence, explain findings, and accel
   </a>
 </p>
 
----
+### Selected ventures
 
-## Selected ventures
-
-| Venture | Strategic focus | Links |
+| Venture | Focus | Links |
 |:--|:--|:--|
 | **Decepticon** | Autonomous red-team operations powered by agentic AI | [Website](https://decepticon.red) · [Repository](https://github.com/JimmyWarner9/Decepticon) |
 | **Bob Quantum** | Post-quantum readiness SDKs and developer infrastructure | [Website](https://bobquantum.vercel.app) · [Repository](https://github.com/JimmyWarner9/bobquantum) |
@@ -75,38 +69,30 @@ The platform explores how AI can correlate evidence, explain findings, and accel
 
 ---
 
-## Interactive 3D
-
-<div align="center">
-  <a href="https://gitcity.natrajx.in/JimmyWarner9/simulation">
-    <img src="https://gitcity.natrajx.in/api/svg?username=JimmyWarner9" width="100%" alt="My 3D GitHub contribution city" />
-  </a>
-</div>
-
-<p align="center">
-  <a href="https://gitcity.natrajx.in/JimmyWarner9/simulation"><strong>Enter my contribution city</strong></a>
-</p>
-
----
-
 ## Technology
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=0D1117" alt="React" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=111827" alt="React" />
   <img src="https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
   <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA" />
 </p>
 
 ---
 
-## About me
+## Interactive 3D
 
-<img align="right" src="./My%20Photo.jpg" width="220" alt="Muhammad Hakimi as a child" />
+<div align="center">
+  <a href="https://gitcity.natrajx.in/JimmyWarner9/simulation">
+    <img src="https://gitcity.natrajx.in/api/svg?username=JimmyWarner9" width="100%" alt="Muhammad Hakimi's 3D GitHub contribution city" />
+  </a>
+</div>
 
-My name is **Muhammad Hakimi**. I was born and raised by my mother, whose care and support continue to shape the person I am today.
+<p align="center">
+  <a href="https://gitcity.natrajx.in/JimmyWarner9/simulation"><strong>Enter my contribution city</strong></a>
+</p>
 
 ---
 
