@@ -52,6 +52,12 @@ I build digital experiences and explore how security teams can understand comple
 
 [Drive through my contribution city](https://gitcity.natrajx.in/JimmyWarner9/simulation) · Powered by [GitCity](https://github.com/rishabhbhartiya/GitCity)
 
+## Support my work
+
+If you find my projects useful, consider sponsoring me on GitHub. Your support helps me continue building independent projects in cybersecurity, AI, and software engineering.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/JimmyWarner9)
+
 ## Let's connect
 
 I'm interested in conversations with security practitioners, developers and potential collaborators who want to build useful, understandable technology.
