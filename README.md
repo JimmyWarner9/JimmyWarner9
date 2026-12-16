@@ -17,7 +17,25 @@
   · <a href="https://www.linkedin.com/company/jimmy-warner-network/">Company</a>
   · <a href="https://gitlab.com/groups/jimmywarnernetwork-group1">GitLab</a>
 </p>
-
+diff --git a/tmp/JimmyWarner9-profile/README.md b/tmp/JimmyWarner9-profile/README.md
+index 0000000..0000000 100644
+--- a/tmp/JimmyWarner9-profile/README.md
++++ b/tmp/JimmyWarner9-profile/README.md
+@@ -32,6 +32,14 @@
+ 
+ My focus is **turning complex data into clear decisions**: investigating security signals, automating technical workflows, and creating products people can understand and trust.
+ 
++## About me
++
++<img align="right" src="./My%20Photo.jpg" width="220" alt="Muhammad Hakimi as a child" />
++
++My name is **Muhammad Hakimi**. I was born and raised by my mother, whose care and support continue to shape the person I am today.
++
++---
++
+ ## Jimmy Warner Network
+ 
+ **An independent technology studio building the next generation of human-led security investigations.**
 <p align="center">
   <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20CYBERSECURITY-ff7a1a?style=for-the-badge" alt="AI and cybersecurity" />
   <img src="https://img.shields.io/badge/BUILT-3D%20%26%20INTERACTIVE-111827?style=for-the-badge&logo=three.js&logoColor=white" alt="3D and interactive" />
