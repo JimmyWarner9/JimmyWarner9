@@ -1,71 +1,102 @@
 
-<a href="https://jimmywarnernetwork.com/">
-  <img width="100%"
-       alt="Jimmy Warner Network"
-       src="./assets/header.svg" />
-</a>
+<div align="center">
+  <a href="https://jimmywarnernetwork.com/">
+    <img src="./assets/header.svg" width="100%" alt="Muhammad Hakimi, Founder of Jimmy Warner Network" />
+  </a>
+</div>
+
+<h1 align="center">Building intelligent systems for a safer digital world.</h1>
 
 <p align="center">
-  <img width="100%"
-       alt="Childhood memories"
-       src="./My%20Photo.jpg" />
-</p>
-
-<h1 align="center">
-  𝙈𝙪𝙝𝙖𝙢𝙢𝙖𝙙 𝙃𝙖𝙠𝙞𝙢𝙞 𝘽𝙞𝙣 𝘼𝙗𝙙𝙪𝙡 𝙈𝙖𝙡𝙞𝙠
-</h1>
-
-<p align="center">
-  <strong>Founder of Jimmy Warner Network</strong>
-  <br/>
-  Cybersecurity · Artificial Intelligence · Software Engineering
+  <strong>Founder · AI/ML Engineer · Cybersecurity Builder</strong>
 </p>
 
 <p align="center">
-  <a href="https://jimmywarnernetwork.com/">Website</a> ·
-  <a href="https://www.linkedin.com/in/muhammad-hakimi-b7a906297/">LinkedIn</a> ·
-  <a href="https://www.linkedin.com/company/jimmy-warner-network/">Company</a> ·
-  <a href="https://gitlab.com/groups/jimmywarnernetwork-group1">GitLab</a>
+  <a href="https://jimmywarnernetwork.com/">Website</a>
+  · <a href="https://www.linkedin.com/in/muhammad-hakimi-b7a906297/">LinkedIn</a>
+  · <a href="https://www.linkedin.com/company/jimmy-warner-network/">Company</a>
+  · <a href="https://gitlab.com/groups/jimmywarnernetwork-group1">GitLab</a>
 </p>
 
-I build digital experiences and explore how security teams can understand complex signals with clarity. My vision for Jimmy Warner Network is an investigation workspace where AI helps connect evidence and explain findings, while people remain in control of decisions.
-
-## What I'm working on
-
-**Jimmy Warner Network** is an independent, early-stage project exploring security investigations and human-led AI. The website includes a sample investigation that illustrates how related alerts and evidence can be reviewed. AI-assisted analysis and integrated security workflows remain development goals.
-
-[Explore Jimmy Warner Network](https://jimmywarnernetwork.com/) · [View the sample investigation](https://jimmywarnernetwork.com/workspace.html?sample=1)
-
-## Selected projects
-
-| Project | What it is | Explore |
-| --- | --- | --- |
-| **3D Real Estate Dashboard** | An interactive property dashboard with a 3D city, building selection and day/night views. | [Repository](https://github.com/JimmyWarner9/real-estate-3d) |
-| **Intan Glass Hall** | A wedding and event venue website in Penang. | [Visit website](https://intanglasshall.my/) |
-| **360 Digital Room** | An immersive room experience. | [Explore](https://jimmywarner9.github.io/Bilik-Digital-360/) |
-| **Pakdin Dalca** | A restaurant website. | [Repository](https://github.com/JimmyWarner9/pakdindalca) |
-| **Carmila Cafe** | A cafe website. | [Repository](https://github.com/JimmyWarner9/CarmilaCafe) |
-
-## My contributions in 3D
-
-[![A 3D skyline built from JimmyWarner9's GitHub contributions](https://gitcity.natrajx.in/api/svg?username=JimmyWarner9)](https://gitcity.natrajx.in/JimmyWarner9/simulation)
-
-[Drive through my contribution city](https://gitcity.natrajx.in/JimmyWarner9/simulation) · Powered by [GitCity](https://github.com/rishabhbhartiya/GitCity)
-
-## Support my work
-
 <p align="center">
-  <a href="https://github.com/sponsors/JimmyWarner9">
-    <img width="180" alt="Jimmy Warner logo" src="./My%20Photo.jpg" />
+  <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20CYBERSECURITY-ff7a1a?style=for-the-badge" alt="AI and cybersecurity" />
+  <img src="https://img.shields.io/badge/BUILT-3D%20%26%20INTERACTIVE-111827?style=for-the-badge&logo=three.js&logoColor=white" alt="3D and interactive" />
+  <img src="https://img.shields.io/badge/LOCATION-MIDDLE%20EAST-111827?style=for-the-badge" alt="Middle East" />
+</p>
+
+---
+
+## The mission
+
+I build where artificial intelligence, cybersecurity, and exceptional digital experiences intersect.
+
+My focus is **turning complex data into clear decisions**: investigating security signals, automating technical workflows, and creating products people can understand and trust.
+
+## Jimmy Warner Network
+
+**An independent technology studio building the next generation of human-led security investigations.**
+
+The platform explores how AI can correlate evidence, explain findings, and accelerate analyst workflows while keeping people in control.
+
+<p>
+  <a href="https://jimmywarnernetwork.com/">
+    <img src="https://img.shields.io/badge/EXPLORE_THE_PLATFORM-FF7A1A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore Jimmy Warner Network" />
+  </a>
+  <a href="https://jimmywarnernetwork.com/workspace.html?sample=1">
+    <img src="https://img.shields.io/badge/VIEW_THE_DEMO-111827?style=for-the-badge&logo=threedotjs&logoColor=white" alt="View the demo" />
   </a>
 </p>
 
-If you find my projects useful, consider sponsoring me on GitHub. Your support helps me continue building independent projects in cybersecurity, AI, and software engineering.
+---
 
-[Become a GitHub Sponsor](https://github.com/sponsors/JimmyWarner9)
+## Selected ventures
 
-## Let's connect
+| Venture | Strategic focus | Links |
+|:--|:--|:--|
+| **Decepticon** | Autonomous red-team operations powered by agentic AI | [Website](https://decepticon.red) · [Repository](https://github.com/JimmyWarner9/Decepticon) |
+| **Bob Quantum** | Post-quantum readiness SDKs and developer infrastructure | [Website](https://bobquantum.vercel.app) · [Repository](https://github.com/JimmyWarner9/bobquantum) |
+| **Basalt** | Local AI inference optimized for NVIDIA Blackwell | [Website](https://basalt.jgulfo.com) · [Repository](https://github.com/JimmyWarner9/basalt) |
+| **SKYLINE** | Interactive Three.js portfolio intelligence for real estate | [Repository](https://github.com/JimmyWarner9/real-estate-3d) |
+| **Mobile Agent Testers** | Parallel AI-driven mobile QA across iOS and Android | [Repository](https://github.com/JimmyWarner9/mobile-agent-testers) |
 
-I'm interested in conversations with security practitioners, developers and potential collaborators who want to build useful, understandable technology.
+---
 
-[Connect on LinkedIn](https://www.linkedin.com/in/muhammad-hakimi-b7a906297/) · [Visit Jimmy Warner Network](https://jimmywarnernetwork.com/)
+## Interactive 3D
+
+<div align="center">
+  <a href="https://gitcity.natrajx.in/JimmyWarner9/simulation">
+    <img src="https://gitcity.natrajx.in/api/svg?username=JimmyWarner9" width="100%" alt="My 3D GitHub contribution city" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://gitcity.natrajx.in/JimmyWarner9/simulation"><strong>Enter my contribution city</strong></a>
+</p>
+
+---
+
+## Technology
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=0D1117" alt="React" />
+  <img src="https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA" />
+</p>
+
+---
+
+## Let's build
+
+I welcome conversations with founders, security practitioners, engineers, and partners building technology that creates measurable impact.
+
+<p>
+  <a href="https://www.linkedin.com/in/muhammad-hakimi-b7a906297/">
+    <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/sponsors/JimmyWarner9">
+    <img src="https://img.shields.io/badge/SUPPORT_THE_WORK-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" />
+  </a>
+</p>
