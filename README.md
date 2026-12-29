@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="https://jimmywarnernetwork.com/">
-    <img src="./assets/live-sketch.webp" width="100%" alt="Muhammad Hakimi, Founder of Jimmy Warner Network" />
+    <img src="./assets/live-sketch-hq.webp" width="100%" alt="Muhammad Hakimi, Founder of Jimmy Warner Network" />
   </a>
 </div>
 
@@ -34,7 +34,7 @@
       My focus is turning complex technical problems into clear, practical systems people can trust.
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="./My%20Photo.jpg" width="220" alt="Muhammad Hakimi" />
+      <img src="./assets/about-me.jpg" width="220" alt="Muhammad Hakimi" />
     </td>
   </tr>
 </table>
