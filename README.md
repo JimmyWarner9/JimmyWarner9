@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="https://jimmywarnernetwork.com/">
-    <img src="./assets/live-sketch.webp" width="640" alt="Muhammad Hakimi, Founder of Jimmy Warner Network" />
+    <img src="./assets/live-sketch.webp" width="100%" alt="Muhammad Hakimi, Founder of Jimmy Warner Network" />
   </a>
 </div>
 
