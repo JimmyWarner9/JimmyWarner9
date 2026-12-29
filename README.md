@@ -1,6 +1,8 @@
+# Muhammad Hakimi Bin Abdul Malik
+
 <div align="center">
   <a href="https://jimmywarnernetwork.com/">
-    <img src="./assets/header.svg" width="100%" alt="Muhammad Hakimi, Founder of Jimmy Warner Network" />
+    <img src="./assets/live-sketch.webp" width="400" alt="Muhammad Hakimi, Founder of Jimmy Warner Network" />
   </a>
 </div>
 
