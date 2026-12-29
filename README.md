@@ -27,11 +27,11 @@
 <table>
   <tr>
     <td width="57%" valign="middle">
-      I am <strong>Muhammad Hakimi</strong>, a founder and builder working across artificial intelligence, cybersecurity, and interactive digital experiences.
+      <em>I am <strong>Muhammad Hakimi</strong>, a founder and builder working across artificial intelligence, cybersecurity, and interactive digital experiences.</em>
       <br><br>
-      I was born and raised by my mother, whose care and resilience continue to shape how I approach life and work.
+      <em>I was born and raised by my mother, whose care and resilience continue to shape how I approach life and work.</em>
       <br><br>
-      My focus is turning complex technical problems into clear, practical systems people can trust.
+      <em>My focus is turning complex technical problems into clear, practical systems people can trust.</em>
     </td>
     <td width="43%" align="center" valign="middle">
       <img src="./assets/about-me.jpg" width="100%" alt="Muhammad Hakimi" />
