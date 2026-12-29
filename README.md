@@ -26,14 +26,14 @@
 
 <table>
   <tr>
-    <td width="57%" valign="middle">
+    <td width="50%" valign="middle">
       <em>I am <strong>Muhammad Hakimi</strong>, a founder and builder working across artificial intelligence, cybersecurity, and interactive digital experiences.</em>
       <br><br>
       <em>I was born and raised by my mother, whose care and resilience continue to shape how I approach life and work.</em>
       <br><br>
       <em>My focus is turning complex technical problems into clear, practical systems people can trust.</em>
     </td>
-    <td width="43%" align="center" valign="middle">
+    <td width="50%" align="center" valign="middle">
       <img src="./assets/about-me.jpg" width="100%" alt="Muhammad Hakimi" />
     </td>
   </tr>
